@@ -41,6 +41,8 @@ myPromise
             }
         })
     }
-    fetchvalue()
+    fetchvalue() 
     .then(result => console.log(result))
     .catch(error => console.log(error));
+
+    /// adding this line for testing purpose
