@@ -49,3 +49,4 @@ Git worktree remove checkout
 
 Git worktree list
 
+## adding chery pick concept in this file for example to understand it 
